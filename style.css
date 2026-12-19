@@ -16,6 +16,7 @@ body {
     overflow: hidden;
 }
 
+
 .glass-panel {
     background: var(--glass);
     backdrop-filter: blur(20px);
