@@ -9,6 +9,7 @@ async function loadSession(moodId) {
         
         if(data.error) { alert(data.error); return; }
 
+
         // Update UI
         document.getElementById('session-info').classList.remove('hidden');
         document.getElementById('hz-display').innerText = data.mood.frequency_range;
